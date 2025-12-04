@@ -12,4 +12,29 @@ Tips: 若运行gym环境的代码时遇到报错，请尝试pip install gym==0.1
 
 * 本书配套的强化学习课程已上线到[伯禹学习平台](https://www.boyuai.com/elites/course/xVqhU42F5IDky94x)，所有人都可以免费学习和讨论。
 
+## 本地运行环境配置
+
+要在本地运行和执行 Notebook，可按以下步骤快速准备环境：
+
+1. 创建并激活虚拟环境（可选）：
+
+   ```bash
+   python -m venv .venv
+   source .venv/bin/activate  # Windows 使用 .venv\\Scripts\\activate
+   ```
+
+2. 安装依赖（包含 Jupyter 及 Notebook 运行所需的常用库）：
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. 启动 Jupyter Lab 或 Notebook：
+
+   ```bash
+   jupyter lab  # 或 jupyter notebook
+   ```
+
+若在网络环境下安装包遇到问题，可以切换国内镜像源或提前下载离线包再进行安装。
+
 ![](https://boyuai.oss-cn-shanghai.aliyuncs.com/disk/tmp/hrl-poster.jpeg)
