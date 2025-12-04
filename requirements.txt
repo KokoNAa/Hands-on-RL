@@ -1,0 +1,10 @@
+numpy
+matplotlib
+torch
+pandas
+seaborn
+tqdm
+gym==0.18.3
+notebook
+jupyterlab
+nbconvert
